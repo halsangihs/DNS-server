@@ -1,0 +1,8 @@
+aman.com 152.123.12.0 A
+amazon.com 176.32.103.205 A
+facebook.com 157.240.241.35 A
+github.com 140.82.121.4 A
+google.com 142.250.190.14 A
+instagram.com 157.240.229.174 A
+netflix.com 52.5.196.168 A
+youtube.com 142.250.72.206 A
